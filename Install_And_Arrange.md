@@ -11,3 +11,13 @@ Thrift是Facebook的一个开源项目，主要是一个跨语言的服务开发
 
 > sudo apt-get install libboost-dev libboost-test-dev  libboost-program-options-dev libevent-dev automake libtool flex bison  pkg-config g++ libssl-dev ant
 
+1. 解压
+
+> tar -zxvf thrift-*.tar.gz
+
+进入目录cd thrift-*
+
+1. 安装编译
+> ./configure
+> make
+> sudo make install
