@@ -20,5 +20,7 @@ Thrift是Facebook的一个开源项目，主要是一个跨语言的服务开发
 1. 安装编译
 
 > ./configure
+
 > make
+
 > sudo make install
