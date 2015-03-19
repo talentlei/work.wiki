@@ -26,4 +26,5 @@ Thrift是Facebook的一个开源项目，主要是一个跨语言的服务开发
 > sudo make install
 
 遇到错误
+
 没有规则可以创建“libtutorialgencpp.la”需要的目标“../../lib/cpp/libthrift.la
