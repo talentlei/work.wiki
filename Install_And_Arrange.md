@@ -31,3 +31,20 @@ Thrift是Facebook的一个开源项目，主要是一个跨语言的服务开发
 
 ##gcc-4.1.2 安装
 http://blog.csdn.net/firefoxbug/article/details/7519565
+
+##安装cmake
+安装
+
+> wget http://www.cmake.org/files/v2.8/cmake-2.8.12.2-Linux-i386.tar.gz
+ 
+解压
+
+> tar xvf cmake-2.8.12.2-Linux-i386.tar.gz
+
+建立连接
+
+> ln -s /usr/cmake-2.8.12.2-Linux-i386/bin/* /usr/bin/
+
+（假设下载解压目录在usr下）
+此方法其实是使用已经编译好的二进制文件，并将该其中的文件连接到usr/bin中，可以使系统快速查找到。
+
