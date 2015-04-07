@@ -48,3 +48,7 @@ http://blog.csdn.net/firefoxbug/article/details/7519565
 （假设下载解压目录在usr下）
 此方法其实是使用已经编译好的二进制文件，并将该其中的文件连接到usr/bin中，可以使系统快速查找到。
 
+
+##安装hadoop
+
+http://blog.csdn.net/ggz631047367/article/details/42426391
