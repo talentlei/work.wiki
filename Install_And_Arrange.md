@@ -52,3 +52,6 @@ http://blog.csdn.net/firefoxbug/article/details/7519565
 ##安装hadoop
 
 http://blog.csdn.net/ggz631047367/article/details/42426391
+
+##安装django
+https://www.howtoforge.com/tutorial/django-install-ubuntu-14.04/
