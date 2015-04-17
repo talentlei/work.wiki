@@ -55,3 +55,4 @@ http://blog.csdn.net/ggz631047367/article/details/42426391
 
 ##安装django
 https://www.howtoforge.com/tutorial/django-install-ubuntu-14.04/
+https://docs.djangoproject.com/en/1.8/intro/tutorial01/
